@@ -66,7 +66,7 @@ dependencies = [
  "mime",
  "percent-encoding",
  "pin-project-lite",
- "rand 0.10.4",
+ "rand 0.10.5",
  "sha1",
  "smallvec",
  "tokio",
@@ -148,7 +148,7 @@ dependencies = [
  "actix-web",
  "anyhow",
  "derive_more",
- "rand 0.10.4",
+ "rand 0.10.5",
  "serde",
  "serde_json",
  "tracing",
@@ -236,7 +236,7 @@ dependencies = [
  "deadpool-postgres",
  "env_logger",
  "futures-util",
- "rand 0.10.4",
+ "rand 0.10.5",
  "reqwest",
  "serde",
  "serde_derive",
@@ -1794,7 +1794,7 @@ dependencies = [
  "hmac 0.13.0",
  "md-5",
  "memchr",
- "rand 0.10.4",
+ "rand 0.10.5",
  "sha2 0.11.0",
  "stringprep",
 ]
@@ -1938,9 +1938,9 @@ dependencies = [
 
 [[package]]
 name = "rand"
-version = "0.10.4"
+version = "0.10.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+checksum = "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7"
 dependencies = [
  "chacha20",
  "getrandom 0.4.1",
@@ -2638,7 +2638,7 @@ dependencies = [
  "pin-project-lite",
  "postgres-protocol",
  "postgres-types",
- "rand 0.10.4",
+ "rand 0.10.5",
  "socket2",
  "tokio",
  "tokio-util",
